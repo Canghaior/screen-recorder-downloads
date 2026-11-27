@@ -2,7 +2,7 @@
 
 录制 Windows 屏幕和电脑播放的声音，也可以同时录制麦克风。录完生成可回看的 MP4，开启的音源还会各自保存为 WAV。
 
-**[下载 Windows x64 版 ZIP](https://github.com/Canghaior/screen-recorder-downloads/releases/download/v0.5.0/ScreenRecorder-0.5.0-win-x64.zip)**
+**[下载 0.5.1 Windows x64 版 ZIP](https://github.com/Canghaior/screen-recorder-downloads/releases/download/v0.5.1/ScreenRecorder-0.5.1-win-x64.zip)**
 
 ## 打开软件
 
@@ -16,10 +16,18 @@
 2. 勾选「播放声音」，并选电脑实际使用的耳机或扬声器。需要录自己说话时，再选「麦克风」。可以点「录前试音」检查电平。
 3. 「保存位置」旁的「浏览」可以更改目录。默认保存在解压目录下的 `data\recordings`，每次录制生成一个子文件夹。
 4. 点「开始录制」。录制中可点「收起窗口」，或者按默认快捷键 `Ctrl + Alt + Shift + H` 收起和恢复控制窗口。
-5. 点「停止并保存」，等到显示「已保存」再点「回看视频」。`review.mp4` 是完整录像，`mic.wav` 和 `system.wav` 是启用后保存的独立音轨。
+5. 点「停止并保存」，等到显示「已保存」再点「回看视频」。`review.mp4` 是回看文件，`mic.wav` 和 `system.wav` 是启用后保存的独立音轨。
+
+## 录制中断后
+
+录制器检测到采集目标尺寸变化、目标关闭、音频设备失效或编码等错误时，会立即开始保存已录到的可读素材。出现「中断后已保存」后，点「回看视频」即可打开本次录制目录里的 `review.mp4`。中断原因和保存结果会显示在录制窗口。
+
+回看文件会包含仍可读取的画面和声音。当前录制使用开始时选定的目标。切换显示器后，可以选新目标开始下一段。
+
+当场生成 MP4 需要录制器仍在运行且存储可写。遇到断电或进程被强制结束，重新打开软件后可用「恢复中断录制」选择原会话目录，恢复已写入的 MKV 和 WAV。
 
 ## 版本与组件
 
-当前为 0.5.0，对应应用版本 0.5.0.0。本机录制与回看测试使用 Windows 11 x64。更多设备组合需实际试用。
+当前为 0.5.1，对应应用版本 0.5.1.0。本机录制与回看测试使用 Windows 11 x64。更多设备组合需实际试用。
 
 应用目录随附 .NET 与相应第三方组件的许可说明。首次启动使用 Gyan 发布的 FFmpeg 9.0.2 Essentials。 [FFmpeg 构建发布方](https://www.gyan.dev/ffmpeg/builds/)
