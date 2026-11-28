@@ -1,8 +1,10 @@
 # 屏幕录制器
 
-Windows 录屏和录音工具。录屏保存 MP4，仅录音保存 M4A。可选择录制电脑播放声、麦克风或两路声音。
+Windows 中文便携录屏和录音工具。录屏保存 MP4，仅录音保存 M4A。可选麦克风、电脑播放声或两路一起录，录制文件保存在本机。
 
-**[下载 0.5.2 Windows x64 版 ZIP](https://github.com/Canghaior/screen-recorder-downloads/releases/download/v0.5.2/ScreenRecorder-0.5.2-win-x64.zip)**
+**[下载 0.5.3 Windows x64 版 ZIP](https://github.com/Canghaior/screen-recorder-downloads/releases/download/v0.5.3/ScreenRecorder-0.5.3-win-x64.zip)** · [版本更新记录](https://github.com/Canghaior/screen-recorder-downloads/releases/tag/v0.5.3)
+
+0.5.3 新增录制中的两路实时电平。开始、停止和保存状态共用同一个主按钮。
 
 ## 打开软件
 
@@ -14,13 +16,13 @@ Windows 录屏和录音工具。录屏保存 MP4，仅录音保存 M4A。可选�
 
 1. 在主界面的「模式」中选择「仅录音」。
 2. 想录自己说话就勾选「麦克风」，想录电脑声音就勾选「播放声音」并选择对应的耳机或扬声器。两项可同时开启，也可先点「录前试音」检查电平。
-3. 点「开始录音」。录完点「停止并保存」，显示「已保存」后点「试听录音」。成品是 `review.m4a`，双路开启时会混到同一份音频。
+3. 点「开始录音」。录完在同一个按钮上点「停止并保存」，显示「已保存」后点「试听录音」。成品是 `review.m4a`，双路开启时会混到同一份音频。
 
 ## 录屏与回看
 
 1. 选择「录屏」，再选择要录的显示器或通过「系统选择器」选窗口。按需勾选音源。
 2. 点「开始录制」。录制中可点「收起窗口」，也可以按默认快捷键 `Ctrl + Alt + Shift + H` 收起和恢复控制窗口。
-3. 点「停止并保存」，看到「已保存」后点「回看视频」，打开 `review.mp4`。
+3. 在同一个按钮上点「停止并保存」，看到「已保存」后点「回看视频」，打开 `review.mp4`。
 
 录屏和录音默认保存在解压目录下的 `data\recordings`，每次录制生成一个子文件夹。点「保存位置」旁的「浏览」可更改目录。「打开文件夹」可查看成品以及启用音源的独立 WAV。
 
@@ -32,6 +34,10 @@ Windows 录屏和录音工具。录屏保存 MP4，仅录音保存 M4A。可选�
 
 ## 版本与组件
 
-当前为 0.5.2，对应应用版本 0.5.2.0。录屏、仅录音和回放使用 Windows 11 x64 验证。
+当前为 0.5.3，对应应用版本 0.5.3.0。建议在 Windows 11 x64 上试用。
 
 应用目录随附 .NET 与相应第三方组件的许可说明。首次启动使用 Gyan 发布的 FFmpeg 9.0.2 Essentials。 [FFmpeg 构建发布方](https://www.gyan.dev/ffmpeg/builds/)
+
+## 试用反馈
+
+遇到启动、声音或保存问题时，请描述 Windows 版本、音频设备和复现步骤。 [提交试用反馈](https://github.com/Canghaior/screen-recorder-downloads/issues/new)
